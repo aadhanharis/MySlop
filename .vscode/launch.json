@@ -1,0 +1,31 @@
+{
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug Feathers App",
+            "skipFiles": [
+                "<node_internals>/"
+            ],
+            "console": "integratedTerminal",
+            "runtimeArgs": [
+                "-r",
+                "ts-node/register"
+            ],
+            "args": [
+                "${workspaceFolder}/src/index.ts"
+            ],
+            "env": {
+                "NODE_ENV": "development"
+            },
+            "outFiles": [
+                "${workspaceFolder}/lib/**/*.js"
+            ], // <-- Add this line
+            "sourceMaps": true,
+            "resolveSourceMapLocations": [
+                "${workspaceFolder}/",
+                "!/node_modules/"
+            ]
+        }
+    ]
+}
